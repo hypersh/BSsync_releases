@@ -4,34 +4,37 @@ Folder synchronization for Windows, with changes you can review before applying 
 
 ## Download
 
-**[Download BS Sync 3.1.0 for Windows x64](https://github.com/hypersh/BSsync_releases/releases/download/v3.1.0/BS_Sync310.exe)**
+**[Download BS Sync 3.2.0 for Windows x64](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0)** — opens the release page; download `BS_Sync320.exe` from its assets.
 
-[SHA-256 checksum](https://github.com/hypersh/BSsync_releases/releases/download/v3.1.0/BS_Sync310.exe.sha256) · [Latest release](https://github.com/hypersh/BSsync_releases/releases/latest) · [Official website](https://tools.bsbiotec.com/bs-sync.php)
+[Release notes and SHA-256 checksum](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0) · [Latest release](https://github.com/hypersh/BSsync_releases/releases/latest) · [Official website](https://tools.bsbiotec.com/bs-sync.php)
 
-Installer: `BS_Sync310.exe` · 17,066,108 bytes · Tested on Windows 11 x64 · English and Korean interface
+Installer: `BS_Sync320.exe` · 13,546,723 bytes · Tested on Windows 11 x64 · English and Korean interface
 
 English · [한국어](README.ko.md)
 
 ## Start in three steps
 
 1. **Install and choose your language.** Open **BS Sync 3**, then select **English** or **한국어** at the top right.
-2. **Choose folders A and B and a mode.** Use **Sync** for changes in both directions, or **Copy** for a mirror in the selected direction.
-3. **Analyze, review, then run.** Choose **Use A**, **Use B**, **Delete both**, or **On hold** where needed. Check proposed deletions before selecting **Run sync** or **Run copy**.
+2. **Choose folders A and B and a mode.** Use **Sync** for changes in both directions, **Mirror** to make one folder match the other, or **Backup** to copy new and changed files without deleting anything.
+3. **Analyze, review, then run.** Conflicts are pre-selected to the later-modified side and marked "auto"; change any of them to **Use A**, **Use B**, **Delete both**, or **On hold**. Check proposed deletions before selecting **Run sync**, **Run mirror** or **Run backup**.
 
-For a first run, try a small test folder. [Read the Quick Start](docs/QUICK_START.md) for the choices, recovery locations, and download verification.
+For a first run, try a small test folder. [Read the Quick Start](docs/QUICK_START.md) for the choices, preserved copies, recovery locations, and download verification.
 
 ## Choose the right mode
 
 | Mode in the app | What it does |
 |---|---|
-| **Sync** | Applies verified changes in both directions, including known deletions. Conflicting independent changes wait for your choice; modification time alone does not select a winner. |
-| **Copy (Mirror)** | Makes the destination match the selected source, A → B or B → A. **Destination-only files and folders are deleted.** Excluded items remain protected. |
+| **Sync** | Applies verified changes in both directions, including known deletions. Independent changes on both sides are pre-selected by modification time and wait for your confirmation; the engine itself never decides by timestamp alone. |
+| **Mirror** | Makes the destination match the selected source, A → B or B → A. **Destination-only files and folders are deleted.** Excluded items remain protected. |
+| **Backup** | Copies new and changed files from the selected source. Nothing on the destination is deleted. |
 
-BS Sync verifies copied contents and records unfinished operations for recovery. Sync keeps previous versions; Copy lets you choose whether to keep them. English/Korean switching, selection and recovery fixes, and faster repeated analysis and small-file copying are included in 3.1.0.
+**Nothing is silently overwritten:** a file that would be replaced or deleted is kept in the same folder as `name [B보존 YYYYMMDD-HHMM].ext` — the side you did not choose in Sync, or a destination file changed separately in Mirror and Backup. Preserved copies are never synced or deleted; remove them yourself when no longer needed.
+
+BS Sync verifies copied contents and records unfinished operations for recovery. Sync and Backup keep previous versions; Mirror lets you choose. 3.2.0 also adds wildcard exclusions (`*.tmp`, `~$*`, `docs/private/*`), a copy re-verification setting, and unattended runs (`BS_Sync.exe --run-task "task"`) that you can register in Windows Task Scheduler.
 
 ## Installer signature
 
-The current installer is **not digitally signed**; Windows reports `NotSigned` and may display a warning. Use the official download above and [verify its SHA-256](docs/QUICK_START.md#verify-the-download). A matching checksum checks the downloaded file, but does not provide a publisher signature. Follow your organization's security policy; do not disable Windows protection to install the app.
+The current installer is **not digitally signed**; Windows reports `NotSigned` and may display a warning. Use the official release page above and [verify its SHA-256](docs/QUICK_START.md#verify-the-download). A matching checksum checks the downloaded file, but does not provide a publisher signature. Follow your organization's security policy; do not disable Windows protection to install the app.
 
 ## Help and project information
 
