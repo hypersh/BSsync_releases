@@ -4,11 +4,13 @@ Folder synchronization for Windows, with changes you can review before applying 
 
 ## Download
 
-**[Download BS Sync 3.2.0 for Windows x64](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0)** — opens the release page; download `BS_Sync320.exe` from its assets.
+**[Download BS Sync 3.2.1 for Windows x64](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1)** — opens the release page; download `BS_Sync321.exe` from its assets.
 
-[Release notes and SHA-256 checksum](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0) · [Latest release](https://github.com/hypersh/BSsync_releases/releases/latest) · [Official website](https://tools.bsbiotec.com/bs-sync.php)
+[Release notes and SHA-256 checksum](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1) · [Latest release](https://github.com/hypersh/BSsync_releases/releases/latest) · [Official website](https://tools.bsbiotec.com/bs-sync.php)
 
-Installer: `BS_Sync320.exe` · 13,546,723 bytes · Tested on Windows 11 x64 · English and Korean interface
+Installer: `BS_Sync321.exe` · 13,549,280 bytes · Tested on Windows 11 x64 · English and Korean interface
+
+3.2.1 fixes analysis stopping with "transfer bundle missing, damaged or incomplete" on very large folders; just analyze again after updating.
 
 English · [한국어](README.ko.md)
 

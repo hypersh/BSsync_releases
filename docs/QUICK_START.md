@@ -1,12 +1,12 @@
 # BS Sync Quick Start
 
-[Download 3.2.0 (release page)](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0) · [Back to overview](../README.md) · [한국어](QUICK_START.ko.md)
+[Download 3.2.1 (release page)](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1) · [Back to overview](../README.md) · [한국어](QUICK_START.ko.md)
 
 BS Sync runs on Windows x64 and has been tested on Windows 11. Personal and business use are free.
 
 ## 1. Install and select a language
 
-Run `BS_Sync320.exe` and open **BS Sync 3**. Choose **English** or **한국어** at the top right while the app is idle. Your choice is remembered. Windows system dialogs use the operating system's language.
+Run `BS_Sync321.exe` and open **BS Sync 3**. Choose **English** or **한국어** at the top right while the app is idle. Your choice is remembered. Windows system dialogs use the operating system's language.
 
 The installer is currently unsigned. See [download verification](#verify-the-download) before installing.
 
@@ -59,24 +59,24 @@ A file that would be overwritten or deleted is renamed in place instead, for exa
 
 **What happens on the first Sync?** With no prior history, equal contents need no copy. For different contents at the same path, the later-modified side is pre-selected and the other version is preserved when you run. A file found only on one side is copied to the other because an earlier deletion cannot be inferred. Mirror and Backup always follow their selected direction.
 
-**Can I upgrade from 3.0.1 or 3.1.x?** Yes. Install 3.2.0 over it; the installation identity, saved tasks, replica IDs, v3 history, and recovery records are preserved. Do not remove the old database first.
+**Can I upgrade from 3.0.1, 3.1.x or 3.2.0?** Yes. Install 3.2.1 over it; the installation identity, saved tasks, replica IDs, v3 history, and recovery records are preserved. Do not remove the old database first.
 
 **Why does analysis still take time?** Repeated analysis checks directory listings and file information to detect changes, while reusing unchanged content records. **Deep scan (slow)** reads all contents. File count, storage, antivirus, and network latency affect the time required.
 
 ## Verify the download
 
-Download `BS_Sync320.exe` and `BS_Sync320.exe.sha256` from the [3.2.0 release page](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0). In PowerShell, from the download folder, run:
+Download `BS_Sync321.exe` and `BS_Sync321.exe.sha256` from the [3.2.1 release page](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1). In PowerShell, from the download folder, run:
 
 ```powershell
-Get-FileHash -LiteralPath .\BS_Sync320.exe -Algorithm SHA256
+Get-FileHash -LiteralPath .\BS_Sync321.exe -Algorithm SHA256
 ```
 
-For 3.2.0, the expected SHA-256 is:
+For 3.2.1, the expected SHA-256 is:
 
 ```text
-864c35658fead5c0de778fce67c1c4abf342fdb684a6d8d5d2570f400671d8a1
+9b9e7d72ec80f31360cfbbc784c3feef41a3ba2ba5a9f49722a49ffc1ef5b47e
 ```
 
-The installer is 13,546,723 bytes. Uppercase and lowercase hash letters are equivalent. A matching hash checks the file against the published checksum; it does not provide a digital publisher signature. The current installer reports **NotSigned**. If Windows or your organization blocks installation, follow the applicable security policy and keep protection enabled.
+The installer is 13,549,280 bytes. Uppercase and lowercase hash letters are equivalent. A matching hash checks the file against the published checksum; it does not provide a digital publisher signature. The current installer reports **NotSigned**. If Windows or your organization blocks installation, follow the applicable security policy and keep protection enabled.
 
 For help, [report a bug](https://github.com/hypersh/BSsync_releases/issues/new?template=bug_report.yml) in English or Korean. Issues are public: use dummy filenames and remove private paths, credentials, and personal information. Attachments are optional; original documents and the full app database are not needed for an initial report.

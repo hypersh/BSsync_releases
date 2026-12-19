@@ -4,11 +4,13 @@
 
 ## 다운로드
 
-**[BS Sync 3.2.0 다운로드 — Windows x64](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0)** — 배포 페이지가 열리며, 첨부 파일에서 `BS_Sync320.exe`를 받습니다.
+**[BS Sync 3.2.1 다운로드 — Windows x64](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1)** — 배포 페이지가 열리며, 첨부 파일에서 `BS_Sync321.exe`를 받습니다.
 
-[배포 설명·SHA-256 체크섬](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0) · [최신 릴리스](https://github.com/hypersh/BSsync_releases/releases/latest) · [공식 웹사이트](https://tools.bsbiotec.com/ko/bs-sync.php)
+[배포 설명·SHA-256 체크섬](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1) · [최신 릴리스](https://github.com/hypersh/BSsync_releases/releases/latest) · [공식 웹사이트](https://tools.bsbiotec.com/ko/bs-sync.php)
 
-설치파일: `BS_Sync320.exe` · 13,546,723바이트 · Windows 11 x64에서 검증 · 한국어·영어 지원
+설치파일: `BS_Sync321.exe` · 13,549,280바이트 · Windows 11 x64에서 검증 · 한국어·영어 지원
+
+3.2.1은 파일이 매우 많은 폴더에서 "전달 묶음이 누락·손상·불완전"으로 분석이 멈추던 문제를 고쳤습니다. 업데이트 후 다시 분석하면 됩니다.
 
 [English](README.md) · 한국어
 

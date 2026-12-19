@@ -1,12 +1,12 @@
 # BS Sync 시작 안내
 
-[3.2.0 다운로드 (배포 페이지)](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0) · [소개로 돌아가기](../README.ko.md) · [English](QUICK_START.md)
+[3.2.1 다운로드 (배포 페이지)](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1) · [소개로 돌아가기](../README.ko.md) · [English](QUICK_START.md)
 
 BS Sync는 Windows x64용이며 Windows 11에서 검증했습니다. 개인과 기업 모두 무료로 사용할 수 있습니다.
 
 ## 1. 설치하고 언어 선택하기
 
-`BS_Sync320.exe`를 설치하고 **BS Sync 3**를 엽니다. 작업 중이 아닐 때 오른쪽 위에서 **한국어** 또는 **English**를 선택하세요. 선택은 다음 실행에도 유지됩니다. Windows 기본 대화상자는 운영체제의 언어를 따릅니다.
+`BS_Sync321.exe`를 설치하고 **BS Sync 3**를 엽니다. 작업 중이 아닐 때 오른쪽 위에서 **한국어** 또는 **English**를 선택하세요. 선택은 다음 실행에도 유지됩니다. Windows 기본 대화상자는 운영체제의 언어를 따릅니다.
 
 현재 설치파일에는 디지털 서명이 없습니다. 설치 전 [다운로드 확인](#다운로드-확인)을 참고하세요.
 
@@ -59,24 +59,24 @@ BS Sync는 Windows x64용이며 Windows 11에서 검증했습니다. 개인과 �
 
 **처음 동기화하면 어떻게 되나요?** 이전 이력이 없으면 내용이 같은 파일은 복사하지 않습니다. 같은 경로의 내용이 다르면 수정시각이 늦은 쪽이 미리 선택되고, 실행하면 다른 쪽은 보존 이름으로 남습니다. 한쪽에만 있는 파일은 과거 삭제 여부를 알 수 없으므로 반대쪽에 복사합니다. 미러와 백업은 지정한 방향을 따릅니다.
 
-**3.0.1이나 3.1.x에서 업데이트할 수 있나요?** 가능합니다. 3.2.0을 설치하면 기존 설치 식별 정보, 저장한 작업, Replica ID, v3 이력과 복구 기록을 유지합니다. 업데이트 전에 기존 DB를 삭제하지 마세요.
+**3.0.1·3.1.x·3.2.0에서 업데이트할 수 있나요?** 가능합니다. 3.2.1을 설치하면 기존 설치 식별 정보, 저장한 작업, Replica ID, v3 이력과 복구 기록을 유지합니다. 업데이트 전에 기존 DB를 삭제하지 마세요.
 
 **반복 분석도 시간이 걸리는 이유는 무엇인가요?** 새 파일과 삭제를 찾기 위해 폴더 목록과 파일 정보를 확인하며, 내용이 그대로인 파일의 기록은 재사용합니다. **정밀 검사(느림)**는 전체 내용을 읽습니다. 파일 수, 저장장치, 백신과 네트워크 지연에 따라 소요 시간이 달라집니다.
 
 ## 다운로드 확인
 
-[3.2.0 배포 페이지](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.0)에서 `BS_Sync320.exe`와 `BS_Sync320.exe.sha256`을 내려받습니다. 다운로드 폴더에서 PowerShell을 열고 실행합니다.
+[3.2.1 배포 페이지](https://github.com/hypersh/BSsync_releases/releases/tag/v3.2.1)에서 `BS_Sync321.exe`와 `BS_Sync321.exe.sha256`을 내려받습니다. 다운로드 폴더에서 PowerShell을 열고 실행합니다.
 
 ```powershell
-Get-FileHash -LiteralPath .\BS_Sync320.exe -Algorithm SHA256
+Get-FileHash -LiteralPath .\BS_Sync321.exe -Algorithm SHA256
 ```
 
-3.2.0의 SHA-256은 다음과 같습니다.
+3.2.1의 SHA-256은 다음과 같습니다.
 
 ```text
-864c35658fead5c0de778fce67c1c4abf342fdb684a6d8d5d2570f400671d8a1
+9b9e7d72ec80f31360cfbbc784c3feef41a3ba2ba5a9f49722a49ffc1ef5b47e
 ```
 
-설치파일 크기는 13,546,723바이트입니다. 해시 문자열의 대소문자는 상관없습니다. 일치하는 해시는 공개한 체크섬과 파일을 대조하는 수단이며 디지털 게시자 서명을 대신하지 않습니다. 현재 설치파일은 **NotSigned**로 표시됩니다. Windows 또는 조직 정책에서 설치를 차단한다면 해당 보안 정책을 따르고 보호 기능을 유지하세요.
+설치파일 크기는 13,549,280바이트입니다. 해시 문자열의 대소문자는 상관없습니다. 일치하는 해시는 공개한 체크섬과 파일을 대조하는 수단이며 디지털 게시자 서명을 대신하지 않습니다. 현재 설치파일은 **NotSigned**로 표시됩니다. Windows 또는 조직 정책에서 설치를 차단한다면 해당 보안 정책을 따르고 보호 기능을 유지하세요.
 
 도움이 필요하면 [오류 제보](https://github.com/hypersh/BSsync_releases/issues/new?template=bug_report.yml)를 한국어 또는 영어로 작성할 수 있습니다. 제보는 공개됩니다. 예제 파일명을 사용하고 개인 경로·비밀번호·개인정보를 지워 주세요. 첨부는 선택 사항이며, 최초 제보에 원본 문서나 앱 DB 전체는 필요하지 않습니다.
